@@ -14,31 +14,59 @@
 - **Fine-Tuning (Optional):** LoRA / QLoRA fine-tuning with Hugging Face PEFT
 - **Web UI:** Gradio (`ChatInterface`) or Streamlit chat elements
 
-## Project Structure
+## Repository Structure
 
 ```text
 domain-chatbot/
-├── .gitignore
-└── README.md
+├── .env.example        # Template for local environment variables
+├── .gitignore          # Excludes venv, .env, model weights, caches, and logs
+├── CONTRIBUTING.md     # Collaborator setup, workflow, and testing checklist
+└── README.md           # Project overview and quickstart
 ```
 
-## Getting Started
+## Getting Started (For Collaborators)
 
-1. **Pull and run a local instruct model (Ollama example):**
-   ```bash
-   ollama pull llama3.2:3b
-   ollama serve
-   ```
+### 1. Clone and Configure Environment
 
-2. **Create a Python virtual environment and install dependencies:**
-   ```bash
-   python -m venv .venv
-   source .venv/bin/activate
-   pip install gradio langchain langchain-community ollama
-   ```
+```bash
+git clone https://github.com/Krishnanand-10/domain-chatbot.git
+cd domain-chatbot
+cp .env.example .env
+```
 
-3. **Run the web app:**
-   - Start your Gradio (`python app.py`) or Streamlit (`streamlit run app.py`) interface and open the local URL in your browser.
+> [!IMPORTANT]
+> `.env` is gitignored so local ports, model names, and tokens stay private. Always check `.env.example` after pulling to see if new variables were added.
+
+### 2. Set Up Python Environment
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install gradio langchain langchain-community ollama
+```
+
+### 3. Pull a Local Model
+
+```bash
+ollama pull llama3.2:3b
+ollama serve
+```
+
+If using `llama.cpp` or Hugging Face PEFT instead of Ollama, place downloaded `.gguf` weights in `models/` or LoRA adapters in `lora_adapters/` (both are gitignored).
+
+### 4. Run the Web App
+
+Start your Gradio (`python app.py`) or Streamlit (`streamlit run app.py`) interface and open the local URL in your browser.
+
+## What Is Gitignored (And How to Recreate It)
+
+To keep the repository lightweight and secure, `.gitignore` excludes:
+
+- **Secrets & Env:** `.env`, `.env.*` (use `.env.example` as your template), `.streamlit/secrets.toml`
+- **Model Weights & Training Artifacts:** `*.gguf`, `*.bin`, `*.safetensors`, `*.pt`, `models/`, `checkpoints/`, `adapters/`, `lora_adapters/`, `hf_cache/`, `outputs/`
+- **Runtime Caches & Logs:** `.venv/`, `__pycache__/`, `.gradio/`, `flagged/`, `logs/`, `*.db`, `*.sqlite3`
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full collaborator guide, branching workflow, and evaluation checklist.
 
 ## Evaluation Focus
 
