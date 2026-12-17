@@ -1,0 +1,11 @@
+schema: spec-driven
+
+context: |
+  Project: Domain Chatbot — University Help-Desk Assistant ("UniDesk Assistant", Case Study 2).
+  Runtime: Local-first Python application using Ollama (default model llama3.2:3b), Gradio web UI,
+  pure-Python TF-IDF FAQ retrieval, sliding-window multi-turn memory with optional SQLite persistence,
+  and deterministic + prompt-level safety and scope guardrails.
+  Constraints:
+  - No secrets, .env files, model weights, or SQLite databases may be committed to Git.
+  - Core unit tests must run offline without requiring a live Ollama server or GPU.
+  - Heavy fine-tuning dependencies (PEFT, transformers, bitsandbytes, trl) must remain optional.

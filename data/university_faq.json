@@ -1,0 +1,212 @@
+[
+  {
+    "id": "adm-01",
+    "category": "admissions",
+    "question": "What are the application deadlines for Fall and Spring admissions?",
+    "answer": "For Fall semester admission, regular undergraduate and graduate applications close on May 15 (early action deadline is January 15). For Spring semester admission, applications close on November 1. Late applications may be considered only for select programs with available seats through the Admissions Office.",
+    "keywords": ["admissions", "application", "deadline", "fall", "spring", "early action", "apply"]
+  },
+  {
+    "id": "adm-02",
+    "category": "admissions",
+    "question": "What are the minimum eligibility criteria for undergraduate programs?",
+    "answer": "Applicants for undergraduate programs must have completed higher secondary education (Grade 12 or equivalent) with a minimum aggregate of 65% (or 2.8 GPA on a 4.0 scale). Engineering and Computer Science tracks additionally require Mathematics and Physics at the Grade 12 level with at least 70%.",
+    "keywords": ["eligibility", "undergraduate", "gpa", "percentage", "requirements", "grade 12", "engineering"]
+  },
+  {
+    "id": "adm-03",
+    "category": "admissions",
+    "question": "Which documents are required to complete my admission application?",
+    "answer": "You must upload official academic transcripts, government-issued photo ID or passport, two letters of recommendation, a statement of purpose (for graduate applicants), and standardized test scorecards if applicable. Original documents must be presented for physical verification during orientation week.",
+    "keywords": ["documents", "transcripts", "id", "recommendation", "statement of purpose", "verification"]
+  },
+  {
+    "id": "adm-04",
+    "category": "admissions",
+    "question": "How does the university handle transfer credits from another accredited institution?",
+    "answer": "Students transferring from accredited institutions may transfer up to 60 undergraduate credits (or 9 graduate credits) for courses with a grade of B or higher that match our curriculum. Submit official course syllabi and transcripts via UniPortal at least four weeks before semester start for evaluation by the Registrar and department chair.",
+    "keywords": ["transfer", "credits", "syllabus", "accredited", "grade", "registrar", "transfer student"]
+  },
+  {
+    "id": "adm-05",
+    "category": "admissions",
+    "question": "Which entrance exams are accepted for undergraduate and graduate admissions?",
+    "answer": "Undergraduate applicants may submit SAT, ACT, or the University Entrance Test (UET) scores. Graduate applicants require GRE or GATE scores for engineering and science programs, or GMAT/CAT for management programs. English proficiency (IELTS 6.5+ or TOEFL iBT 80+) is required for international applicants from non-English-medium schools.",
+    "keywords": ["entrance exam", "sat", "act", "gre", "gate", "gmat", "ielts", "toefl", "test scores"]
+  },
+  {
+    "id": "adm-06",
+    "category": "admissions",
+    "question": "How can I check the status of my admission application?",
+    "answer": "Log in to UniPortal using your application ID and registered email to view real-time status updates (Submitted, Under Review, Shortlisted, or Decision Released). Admission decisions are typically released within 4 to 6 weeks of the application deadline, and you can contact admissions@university.edu for urgent inquiries.",
+    "keywords": ["status", "application", "uniportal", "decision", "track", "admissions office"]
+  },
+  {
+    "id": "fee-01",
+    "category": "fee_deadlines",
+    "question": "When is semester tuition due?",
+    "answer": "Fall semester tuition is due by August 10, and Spring semester tuition is due by January 10. Summer term fees are due by May 20. Invoices are generated on UniPortal 30 days prior to each due date.",
+    "keywords": ["tuition", "due date", "fee deadline", "payment", "fall", "spring", "summer", "invoice"]
+  },
+  {
+    "id": "fee-02",
+    "category": "fee_deadlines",
+    "question": "What is the late fee policy if I miss the tuition payment deadline?",
+    "answer": "A flat late fee of $75 is applied if tuition is not paid within 5 calendar days after the due date, followed by $25 per additional week. Students with unpaid balances after week 3 may have a registration hold placed on their account, preventing course enrollment and exam hall-ticket downloads.",
+    "keywords": ["late fee", "penalty", "overdue", "hold", "registration hold", "deadline"]
+  },
+  {
+    "id": "fee-03",
+    "category": "fee_deadlines",
+    "question": "What scholarships and financial aid options are available?",
+    "answer": "The university offers Merit Excellence Scholarships (25% to 100% tuition waiver based on entrance scores or GPA >= 3.7), Need-Based Financial Aid Grants, and Graduate Teaching/Research Assistantships. Scholarship applications for continuing students are due by June 30 for the upcoming academic year.",
+    "keywords": ["scholarship", "financial aid", "waiver", "merit", "grant", "assistantship", "gpa"]
+  },
+  {
+    "id": "fee-04",
+    "category": "fee_deadlines",
+    "question": "Can I pay my tuition in installments?",
+    "answer": "Yes. Students in good standing may enroll in the 3-Installment Payment Plan via UniPortal before the semester due date (40% at registration, 30% in week 5, and 30% in week 10). A one-time administrative enrollment fee of $30 applies per semester.",
+    "keywords": ["installment", "payment plan", "split payment", "tuition", "bursar", "uniportal"]
+  },
+  {
+    "id": "fee-05",
+    "category": "fee_deadlines",
+    "question": "What is the tuition refund policy if I drop courses or withdraw?",
+    "answer": "Students who drop courses or withdraw before the end of Week 1 receive a 100% tuition refund (excluding the non-refundable registration deposit). Withdrawals during Week 2 receive a 75% refund, Week 3 receives 50%, and no refunds are issued after Week 3. Approved refunds are processed within 14 business days.",
+    "keywords": ["refund", "withdraw", "drop", "tuition", "policy", "percentage", "deposit"]
+  },
+  {
+    "id": "fee-06",
+    "category": "fee_deadlines",
+    "question": "What payment methods are accepted for university fees?",
+    "answer": "The Student Accounts (Bursar's) Office accepts online ACH bank transfers, debit/credit cards (2.5% convenience fee on credit cards), wire transfers for international students, and certified bank drafts at the Finance Counter in Admin Block Room 104. Cash payments are not accepted.",
+    "keywords": ["payment methods", "bank transfer", "credit card", "wire transfer", "bursar", "receipt"]
+  },
+  {
+    "id": "tt-01",
+    "category": "timetables",
+    "question": "What are the start and end dates for the Fall and Spring semesters?",
+    "answer": "The Fall semester runs from August 24 to December 12 (with final exams December 5–12). The Spring semester runs from January 18 to May 8 (with final exams May 1–8). The optional Summer session runs for 8 weeks from June 1 to July 24.",
+    "keywords": ["semester", "academic calendar", "start date", "end date", "fall", "spring", "summer"]
+  },
+  {
+    "id": "tt-02",
+    "category": "timetables",
+    "question": "Where can I view my personal class timetable and room assignments?",
+    "answer": "Your personalized weekly class schedule, including lecture halls, lab sections, and instructor names, is available under 'My Timetable' on UniPortal and the UniMobile app. Room updates during the first two weeks of term are synced automatically and sent via campus email.",
+    "keywords": ["class schedule", "timetable", "room", "lecture", "uniportal", "unimobile"]
+  },
+  {
+    "id": "tt-03",
+    "category": "timetables",
+    "question": "When are mid-term and final exam timetables published?",
+    "answer": "Mid-term exam schedules are published by the Registrar's Office at least 3 weeks before exams (typically Week 7 for Fall/Spring). Final exam timetables are released 4 weeks before the end of classes. Students with two exams scheduled at the same time must report conflicts to the Registrar within 5 working days of publication.",
+    "keywords": ["exam", "timetable", "midterm", "final exam", "conflict", "registrar", "schedule"]
+  },
+  {
+    "id": "tt-04",
+    "category": "timetables",
+    "question": "What are the add/drop and course withdrawal deadlines?",
+    "answer": "Students can add or drop courses without academic penalty during the first 10 instructional days (Weeks 1–2) of the semester via UniPortal. After Week 2, students may withdraw from a course with a 'W' grade on their transcript up until the end of Week 8.",
+    "keywords": ["add", "drop", "withdrawal", "deadline", "course registration", "w grade", "uniportal"]
+  },
+  {
+    "id": "tt-05",
+    "category": "timetables",
+    "question": "What are the official university holidays and breaks?",
+    "answer": "Official breaks include Fall Mid-Semester Break (October 14–16), Thanksgiving Break (November 26–29), Winter Recess (December 13–January 17), and Spring Break (March 15–19). Classes are also suspended on national public holidays listed on the Academic Calendar.",
+    "keywords": ["holidays", "breaks", "winter recess", "spring break", "thanksgiving", "calendar"]
+  },
+  {
+    "id": "tt-06",
+    "category": "timetables",
+    "question": "What are the standard daily class slot timings?",
+    "answer": "Standard lecture slots run Monday through Friday from 8:30 AM to 5:30 PM in 55-minute or 85-minute blocks, with a campus-wide lunch break window between 12:30 PM and 1:30 PM. Evening graduate seminars run from 6:00 PM to 8:45 PM.",
+    "keywords": ["class timings", "slots", "hours", "lunch break", "evening", "schedule"]
+  },
+  {
+    "id": "lab-01",
+    "category": "labs",
+    "question": "What are the operating hours for Computer Science, Engineering, and Science labs?",
+    "answer": "General Computer Science labs (Block C, Rooms 201–205) are open Monday to Saturday from 8:00 AM to 9:00 PM. Specialized Engineering and Wet Science labs operate Monday to Friday from 8:30 AM to 6:00 PM under technician supervision, and are closed on Sundays and public holidays.",
+    "keywords": ["labs", "timings", "hours", "computer science", "engineering", "science", "open"]
+  },
+  {
+    "id": "lab-02",
+    "category": "labs",
+    "question": "How do I book a lab workstation or project bench outside scheduled class hours?",
+    "answer": "Students can reserve available lab benches, GPU workstations, or fabrication equipment up to 7 days in advance through the LabBook portal using their student ID. Reservations are capped at 3 hours per day per student, and bookings are released if you do not check in within 15 minutes.",
+    "keywords": ["book", "booking", "reservation", "labbook", "workstation", "gpu", "bench"]
+  },
+  {
+    "id": "lab-03",
+    "category": "labs",
+    "question": "What safety rules must be followed in Engineering and Science laboratories?",
+    "answer": "All students must complete the annual Lab Safety Orientation before gaining card access. Closed-toe shoes, safety goggles, and lab coats are mandatory in chemistry, biology, and workshop labs. Food, beverages, loose clothing, and working alone with hazardous equipment are strictly prohibited.",
+    "keywords": ["safety", "rules", "goggles", "lab coat", "orientation", "ppe", "hazardous"]
+  },
+  {
+    "id": "lab-04",
+    "category": "labs",
+    "question": "How can students request access to specialized lab equipment or hardware kits?",
+    "answer": "Specialized instruments (oscilloscopes, 3D printers, CNC routers, spectrometers, and IoT kits) require faculty advisor sign-off on the Equipment Request Form in LabBook. Checked-out portable hardware kits must be returned to the Lab Store within 14 days, or late fines and replacement charges apply.",
+    "keywords": ["equipment", "hardware", "3d printer", "oscilloscope", "checkout", "access", "kit"]
+  },
+  {
+    "id": "lab-05",
+    "category": "labs",
+    "question": "What software is pre-installed on the Computer Science and Engineering lab machines?",
+    "answer": "CS and Engineering lab workstations dual-boot Ubuntu Linux and Windows 11 and include Python, GCC/Clang, VS Code, Docker, MATLAB, SolidWorks, AutoCAD, KiCad, and CUDA toolkits. Additional licensed software requests can be submitted to it-helpdesk@university.edu at least 2 weeks before a course starts.",
+    "keywords": ["software", "linux", "matlab", "solidworks", "autocad", "python", "cuda", "installed"]
+  },
+  {
+    "id": "lab-06",
+    "category": "labs",
+    "question": "Can I get after-hours lab access for capstone or thesis research?",
+    "answer": "Final-year capstone students and graduate researchers may apply for extended after-hours keycard access (until 11:30 PM) with written approval from their thesis supervisor and the Department Lab Coordinator. Buddy-system rules apply after 8:00 PM in all hardware and wet labs.",
+    "keywords": ["after hours", "keycard", "capstone", "thesis", "research", "extended access"]
+  },
+  {
+    "id": "evt-01",
+    "category": "events",
+    "question": "When is New Student Orientation and what does it cover?",
+    "answer": "New Student Orientation takes place during the week prior to classes (August 17–21 for Fall; January 12–15 for Spring). It covers campus tours, ID card issuance, document verification, academic advising, IT/UniPortal setup, and department welcome mixers.",
+    "keywords": ["orientation", "freshers", "new student", "welcome", "id card", "advising"]
+  },
+  {
+    "id": "evt-02",
+    "category": "events",
+    "question": "When is the annual university tech fest held and how can I participate?",
+    "answer": "TechNova, our annual 3-day technology and innovation festival, is held every year in the third week of October. Events include robotics battles, coding contests, paper presentations, and tech talks. Registrations open September 15 on the Student Events Portal, and university students receive free entry with a valid ID.",
+    "keywords": ["tech fest", "technova", "festival", "robotics", "coding", "registration"]
+  },
+  {
+    "id": "evt-03",
+    "category": "events",
+    "question": "Are there campus hackathons and how do teams register?",
+    "answer": "Yes! The university hosts 'UniHack' (a 36-hour flagship hackathon every February) and 'AI BuildDay' (a 24-hour themed sprint in November). Teams of 2 to 4 students can register via the Events Portal; solo participants are matched during the team-formation mixer at kickoff.",
+    "keywords": ["hackathon", "unihack", "team", "register", "coding", "ai buildday"]
+  },
+  {
+    "id": "evt-04",
+    "category": "events",
+    "question": "When is the Campus Career Fair and how should students prepare?",
+    "answer": "The Fall Career & Internship Fair is held in late September, and the Spring Career Fair takes place in early March at the Main Auditorium. Over 80 employers attend. Students should upload an updated resume to the Career Services portal at least one week prior and attend in business-casual attire with their student ID.",
+    "keywords": ["career fair", "internship", "jobs", "resume", "placements", "employers"]
+  },
+  {
+    "id": "evt-05",
+    "category": "events",
+    "question": "When is Convocation (Graduation) and how do graduating students RSVP?",
+    "answer": "Annual Convocation is held on the third Saturday of May in the University Convocation Hall. Eligible graduating students who have cleared all academic and financial holds must RSVP via UniPortal by April 10 to reserve their academic regalia and up to 4 guest passes.",
+    "keywords": ["convocation", "graduation", "rsvp", "regalia", "guest passes", "ceremony"]
+  },
+  {
+    "id": "evt-06",
+    "category": "events",
+    "question": "How do I join or register a student club or society?",
+    "answer": "The Student Clubs Fair is held during Week 2 of each semester on the Central Quad, where all 45+ technical, cultural, and sports clubs host sign-up booths. You can also browse and join clubs year-round on the CampusLife portal, or submit a New Club Charter with 15 founding members to the Student Activities Office.",
+    "keywords": ["clubs", "societies", "registration", "student activities", "campuslife", "join"]
+  }
+]
